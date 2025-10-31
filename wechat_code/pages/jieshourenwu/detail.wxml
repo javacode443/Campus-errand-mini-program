@@ -1,0 +1,143 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+    <!-- ${column.loginUser}, dingdanbianhao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">订单编号：</view>
+<view class="detail-item-text">{{detailList.dingdanbianhao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">任务名称：</view>
+<view class="detail-item-text">{{detailList.renwumingcheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">取件地方：</view>
+<view class="detail-item-text">{{detailList.qujiandifang}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">送达地方：</view>
+<view class="detail-item-text">{{detailList.songdadifang}}</view>
+</view>
+    <!-- ${column.loginUser}, baochou,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">报酬：</view>
+<view class="detail-item-text">{{detailList.baochou}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, zhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shouji,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">手机：</view>
+<view class="detail-item-text">{{detailList.shouji}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, dingdanzhuangtai,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">订单状态：</view>
+<view class="detail-item-text">{{detailList.dingdanzhuangtai}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">接受时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, jiedanrenzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">接单人账号：</view>
+<view class="detail-item-text">{{detailList.jiedanrenzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiedanrenxingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">接单人姓名：</view>
+<view class="detail-item-text">{{detailList.jiedanrenxingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, lianxifangshi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">联系方式：</view>
+<view class="detail-item-text">{{detailList.lianxifangshi}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{quxiaodingdanShow}}"
+     data-info="quxiaodingdan,'','',''" bind:tap="onAcrossTap" >
+取消
+</button>
+    <button  class="common-btn"  wx:if="{{!quxiaodingdanShow}}"
+             data-info="quxiaodingdan,'','',''" bind:tap="onAcrossTap" >
+        取消
+    </button>
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='支付'}}">支付</button>
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='未支付'}}">支付</button>
+<button class="pay"  wx:if="{{detailList.ispay=='已支付'}}">已支付</button>
+
+
+
+
+    
+
+
+</view>
+
+</view>
+</view>

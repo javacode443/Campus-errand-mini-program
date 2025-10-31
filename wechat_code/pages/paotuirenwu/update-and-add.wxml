@@ -1,0 +1,142 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   renwumingcheng 普  -->
+    <view class="item-box">
+        <view class="item-label">任务名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.renwumingcheng==true}}"  placeholder="任务名称" model:value="{{renwumingcheng}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadfengmian">
+    <view   class="item-label">封面</view>
+    <image  src="{{fengmianPath?fengmianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+    <!-- 无   qujiandifang 普  -->
+    <view class="item-box">
+        <view class="item-label">取件地方</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qujiandifang==true}}"  placeholder="取件地方" model:value="{{qujiandifang}}" />
+    </view>
+
+
+    <!-- 无   songdadifang 普  -->
+    <view class="item-box">
+        <view class="item-label">送达地方</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.songdadifang==true}}"  placeholder="送达地方" model:value="{{songdadifang}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">需求时间</view>
+        <view class="down-item-picker"  bindtap="onxuqiushijianTap">
+            <view class="down-item-picker-text">         {{xuqiushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showxuqiushijian}}" bind:dateHandler="xuqiushijianTap"></com-date>
+
+    <!-- 无   baochou 普  -->
+    <view class="item-box">
+        <view class="item-label">报酬</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.baochou==true}}"  placeholder="报酬" model:value="{{baochou}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >任务状态</view>
+    <picker   class="down-item-picker"     bindchange="renwuzhuangtaiChange" value="{{renwuzhuangtaiIndex}}"  range="{{renwuzhuangtaiList}}">
+                <view class="down-item-picker-text">
+                    {{renwuzhuangtaiIndex||renwuzhuangtaiIndex==0?renwuzhuangtaiList[renwuzhuangtaiIndex]:"请选择任务状态"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box"  >
+        <view class="item-label">发布时间</view>
+        <view class="down-item-picker"  bindtap="onfabushijianTap">
+            <view class="down-item-picker-text">         {{fabushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfabushijian}}" bind:dateHandler="fabushijianTap"></com-date>
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   xingming 普  -->
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+
+    <!-- 无   shouji 普  -->
+    <view class="item-box">
+        <view class="item-label">手机</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shouji==true}}"  placeholder="手机" model:value="{{shouji}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

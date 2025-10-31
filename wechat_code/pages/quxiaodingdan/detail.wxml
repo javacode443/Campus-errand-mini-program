@@ -1,0 +1,98 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">订单编号：</view>
+<view class="detail-item-text">{{detailList.dingdanbianhao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">任务名称：</view>
+<view class="detail-item-text">{{detailList.renwumingcheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">取件地方：</view>
+<view class="detail-item-text">{{detailList.qujiandifang}}</view>
+</view>
+    <!-- ${column.loginUser}, baochou,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">报酬：</view>
+<view class="detail-item-text">{{detailList.baochou}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">取消时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, zhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">取消原因</view>
+<view class="detail-item-text">{{detailList.quxiaoyuanyin}}</view>
+</view>
+<view  class="detail-item-box">
+<view class="detail-item-label">审核状态：</view>
+<view wx:if="{{detailList.sfsh=='是'}}" class="text" class="detail-item-text">通过</view>
+<view wx:if="{{detailList.sfsh=='否'}}" class="text" class="detail-item-text">不通过</view>
+<view wx:if="{{detailList.sfsh=='待审核'}}" class="text" class="detail-item-text">待审核</view>
+</view>
+<view class="detail-item-box">
+<view class="detail-item-label">回复内容</view>
+<view class="detail-item-text">{{detailList.shhf}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

@@ -1,0 +1,179 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   dingdanbianhao 普  -->
+    <view class="item-box">
+        <view class="item-label">订单编号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.dingdanbianhao==true}}"  placeholder="订单编号" model:value="{{dingdanbianhao}}" />
+    </view>
+
+
+    <!-- 无   renwumingcheng 普  -->
+    <view class="item-box">
+        <view class="item-label">任务名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.renwumingcheng==true}}"  placeholder="任务名称" model:value="{{renwumingcheng}}" />
+    </view>
+
+
+    <!-- 无   qujiandifang 普  -->
+    <view class="item-box">
+        <view class="item-label">取件地方</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qujiandifang==true}}"  placeholder="取件地方" model:value="{{qujiandifang}}" />
+    </view>
+
+
+    <!-- 无   songdadifang 普  -->
+    <view class="item-box">
+        <view class="item-label">送达地方</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.songdadifang==true}}"  placeholder="送达地方" model:value="{{songdadifang}}" />
+    </view>
+
+
+    <!-- 无   baochou 普  -->
+    <view class="item-box">
+        <view class="item-label">报酬</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.baochou==true}}"  placeholder="报酬" model:value="{{baochou}}" />
+    </view>
+
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   xingming 普  -->
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+
+    <!-- 无   shouji 普  -->
+    <view class="item-box">
+        <view class="item-label">手机</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shouji==true}}"  placeholder="手机" model:value="{{shouji}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >订单状态</view>
+    <picker   class="down-item-picker"   disabled="true"   bindchange="dingdanzhuangtaiChange" value="{{dingdanzhuangtaiIndex}}"  range="{{dingdanzhuangtaiList}}">
+                <view class="down-item-picker-text">
+                    {{dingdanzhuangtaiIndex||dingdanzhuangtaiIndex==0?dingdanzhuangtaiList[dingdanzhuangtaiIndex]:"请选择订单状态"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box"  >
+        <view class="item-label">接受时间</view>
+        <view class="down-item-picker"  bindtap="onjieshoushijianTap">
+            <view class="down-item-picker-text">         {{jieshoushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showjieshoushijian}}" bind:dateHandler="jieshoushijianTap"></com-date>
+
+    <!-- 无   jiedanrenzhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">接单人账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiedanrenzhanghao==true}}"  placeholder="接单人账号" model:value="{{jiedanrenzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">接单人姓名</view>
+        <input  class="item-input" type="text"   placeholder="接单人姓名" model:value="{{jiedanrenxingming}}" />
+    </view>
+
+    <!-- 无   lianxifangshi 普  -->
+    <view class="item-box">
+        <view class="item-label">联系方式</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianxifangshi==true}}"  placeholder="联系方式" model:value="{{lianxifangshi}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

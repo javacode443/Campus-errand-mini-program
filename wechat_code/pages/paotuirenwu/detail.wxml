@@ -1,0 +1,124 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#06988830'   indicator-active-color="#069888"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"   wx:key="{{index}}">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">任务名称：</view>
+<view class="detail-item-text">{{detailList.renwumingcheng}}</view>
+</view>
+<view class="detail-detail-img-box">
+<view class="detail-item-label">封面：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.fengmian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+    <!-- ${column.loginUser}, qujiandifang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">取件地方：</view>
+<view class="detail-item-text">{{detailList.qujiandifang}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, songdadifang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">送达地方：</view>
+<view class="detail-item-text">{{detailList.songdadifang}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">需求时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, baochou,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">报酬：</view>
+<view class="detail-item-text">{{detailList.baochou}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">任务状态：</view>
+<view class="detail-item-text">{{detailList.renwuzhuangtai}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">发布时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, zhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shouji,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">手机：</view>
+<view class="detail-item-text">{{detailList.shouji}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{jieshourenwuShow}}"
+     data-info="jieshourenwu,'','renwuzhuangtai','已接单',renwuzhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+接受
+</button>
+    <button  class="common-btn"  wx:if="{{!jieshourenwuShow}}"
+             data-info="jieshourenwu,'','renwuzhuangtai','已接单',renwuzhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+        接受
+    </button>
+
+
+    
+
+
+</view>
+
+</view>
+</view>
